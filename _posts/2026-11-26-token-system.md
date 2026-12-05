@@ -33,3 +33,7 @@ With **Token System (NPC Manager)**, I built a high-performance, generic framewo
 - **Source Subscriber Stealing:** Allow higher-priority sources to dynamically steal subscribers from other sources when demand shifts.
 - **Runtime Customization:** Modify how tokens and tasks are evaluated and distributed—or adjust available instance counts—dynamically at runtime.
 - **Data Asset & GameplayTag Driven:** Configure tokens and tasks via Data Assets for rapid iteration and integrate cleanly with existing systems using `GameplayTags`.
+
+## Documentation
+
+<a href="{{ '/assets/docs/TokenSystem_Documentation.pdf' | relative_url }}" class="btn btn--primary" target="_blank" rel="noopener">View / Download PDF Documentation</a>
